@@ -1,0 +1,13 @@
+# Users
+0 Alice
+1 Bob
+2 Charlie
+3 David
+4 Eve
+
+# Friendships
+0 1 5
+1 2 3
+2 3 4
+3 4 2
+0 4 1
